@@ -38,10 +38,9 @@ intelliforensics/
 │   ├── .env.example
 │   └── server.js
 └── frontend/
-    └── intelliforensics-frontend-complete/
-        ├── public/      # Favicon
-        ├── src/         # Components, context, API client, pages
-        └── .env.example
+    ├── public/          # Favicon
+    ├── src/             # Components, context, API client, pages
+    └── .env.example
 ```
 
 ## 🚀 Getting Started
@@ -93,7 +92,7 @@ Health check: `http://localhost:5000/api/health`
 ### 3️⃣ Configure & start the frontend
 
 ```bash
-cd ../frontend/intelliforensics-frontend-complete
+cd ../frontend
 npm install
 npm run dev
 ```
