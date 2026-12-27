@@ -1,0 +1,33 @@
+{
+  "device_info": "Samsung Galaxy S21 - IMEI 358240051111110",
+  "contacts": [
+    { "name": "Rahul Sharma", "phone": "+919812345670", "email": "rahul@example.com" },
+    { "name": "Priya Verma", "phone": "+919812345671", "email": "priya@example.com" },
+    { "name": "Unknown Caller", "phone": "+919999988888", "email": null }
+  ],
+  "calls": [
+    { "phone_number": "+919812345670", "call_type": "outgoing", "duration_secs": 184, "call_time": "2026-05-01T10:15:00" },
+    { "phone_number": "+919812345670", "call_type": "incoming", "duration_secs": 42, "call_time": "2026-05-01T18:42:00" },
+    { "phone_number": "+919999988888", "call_type": "missed", "duration_secs": 0, "call_time": "2026-05-02T02:13:00" },
+    { "phone_number": "+919812345671", "call_type": "outgoing", "duration_secs": 305, "call_time": "2026-05-02T09:05:00" }
+  ],
+  "messages": [
+    { "phone_number": "+919812345670", "platform": "whatsapp", "direction": "outgoing", "content": "Send the package tomorrow", "sent_at": "2026-05-01T10:20:00" },
+    { "phone_number": "+919812345670", "platform": "whatsapp", "direction": "incoming", "content": "Ok, wire transfer is ready", "sent_at": "2026-05-01T10:25:00" },
+    { "phone_number": "+919999988888", "platform": "sms", "direction": "incoming", "content": "Your OTP is 445221, do not share", "sent_at": "2026-05-02T02:14:00" },
+    { "phone_number": "+919812345671", "platform": "telegram", "direction": "outgoing", "content": "Meeting confirmed at 7pm", "sent_at": "2026-05-02T11:00:00" }
+  ],
+  "locations": [
+    { "latitude": 28.6139, "longitude": 77.2090, "address": "Connaught Place, Delhi", "recorded_at": "2026-05-01T10:30:00", "source": "GPS" },
+    { "latitude": 28.5355, "longitude": 77.3910, "address": "Noida Sector 18", "recorded_at": "2026-05-01T22:10:00", "source": "GPS" },
+    { "latitude": 28.4595, "longitude": 77.0266, "address": "Gurugram Cyber Hub", "recorded_at": "2026-05-02T09:45:00", "source": "Cell Tower" }
+  ],
+  "media_files": [
+    { "file_name": "IMG_0231.jpg", "file_type": "image", "file_size_kb": 2048, "created_at_device": "2026-05-01T09:00:00", "hash_sha256": "a1b2c3d4e5f6" },
+    { "file_name": "VID_0099.mp4", "file_type": "video", "file_size_kb": 15360, "created_at_device": "2026-05-01T20:00:00", "hash_sha256": "f6e5d4c3b2a1" }
+  ],
+  "browser_history": [
+    { "url": "https://example.com/transfer", "title": "Money Transfer Portal", "visited_at": "2026-05-01T11:00:00" },
+    { "url": "https://maps.example.com/route?to=GurugramCyberHub", "title": "Directions", "visited_at": "2026-05-02T08:30:00" }
+  ]
+}
